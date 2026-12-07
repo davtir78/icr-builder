@@ -132,7 +132,7 @@ export const SECTION_GUIDE = [
     title: 'Security', slug: 'security', required: true,
     summary: 'Authentication, authorisation, transport, network path, and the controls inherited from the pattern.',
     why: 'Reference the pattern’s controls instead of restating them, so they cannot drift, and write down only what this integration adds.',
-    points: ['Authentication of each party, and how credentials are issued and rotated.', 'Authorisation: what each consumer may and may not do.', 'Transport: protocol and minimum TLS version.', 'Network path: public internet, private link or dedicated connection; allow-listing.', 'Controls inherited from the pattern (reference them), and any extra controls this integration adds.'],
+    points: ['Authentication of each party, and how credentials are issued and rotated.', 'Authorisation: what each consumer may and may not do.', 'Transport: protocol and its minimum version (TLS for HTTPS and FTPS; SSH for SFTP).', 'Network path: public internet, private link or dedicated connection; allow-listing.', 'Controls inherited from the pattern (reference them), and any extra controls this integration adds.'],
   },
   {
     title: 'Service levels', slug: 'service-levels', required: true,
